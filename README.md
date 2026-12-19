@@ -210,4 +210,4 @@ taskflow/
 
 ## Author
 
-Built by **Milan Bhalala**. _Add your GitHub, LinkedIn or portfolio link here._
+Built by **Isha Bhalala**. GitHub: [ishani101](https://github.com/ishani101)
